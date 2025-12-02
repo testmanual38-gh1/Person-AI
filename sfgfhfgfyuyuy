@@ -1,0 +1,6 @@
+commit-checker-demo/
+│
+├── README.md
+├── src/
+│   └── main.py
+└── .gitignore
